@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Roads Team Novel",
+    "author": "Pikam",
+    "version": 1,
+    "source": "https://roadsteami.net",
+    "regexp": "https?:\\/\\/(www\\.)?roadsteami\\.net\\/manga\\/[^\\/?#]+\\/?(\\?.*)?",
+    "description": "Đọc novel (truyện chữ) từ Roads Team",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "novel",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

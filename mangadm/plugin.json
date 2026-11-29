@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "MangaDM",
+    "author": "Pikam",
+    "version": 1,
+    "source": "https://mangadm.me",
+    "regexp": "https?:\\/\\/(www\\.)?mangadm\\.me\\/(\\d{4}\\/\\d{2}\\/\\d{2}\\/[^\\/?#]+|[A-Za-z][A-Za-z0-9]*)\\/?(\\?.*)?",
+    "description": "Đọc truyện tranh BL từ MangaDM",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

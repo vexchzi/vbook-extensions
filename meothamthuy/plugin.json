@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Mèo Thâm Thuý",
+    "author": "Pikam",
+    "version": 3,
+    "source": "https://meothamthuy123.com",
+    "regexp": "https?:\\/\\/(www\\.)?meothamthuy\\d*\\.com\\/manga\\/[^\\/?#]+\\/?(\\?.*)?",
+    "description": "Đọc truyện tranh đam mỹ từ Mèo Thâm Thuý",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

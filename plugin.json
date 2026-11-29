@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "author": "Pikam",
+    "description": "Kho tiện ích vBook của Pikam"
+  },
+  "data": [
+    {
+      "name": "AO3 - Archive of Our Own",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/ao3/plugin.zip",
+      "version": 1,
+      "source": "https://archiveofourown.org",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/ao3/icon.png",
+      "description": "Đọc fanfic trên Archive of Our Own (AO3)",
+      "type": "novel",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "Comix",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/comix/plugin.zip",
+      "version": 2,
+      "source": "https://comix.to",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/comix/icon.png",
+      "description": "Comix.to - lọc Boys Love theo tag chi tiết (chạy bằng trình duyệt trong app)",
+      "type": "comic",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "DesireScans",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/desirescans/plugin.zip",
+      "version": 4,
+      "source": "https://desirescans.com",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/desirescans/icon.png",
+      "description": "Read BL / Yaoi comics from DesireScans (free chapters only)",
+      "type": "comic",
+      "locale": "en_US",
+      "tag": "nsfw"
+    },
+    {
+      "name": "Dưa Leo Truyện",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/dualeotruyen/plugin.zip",
+      "version": 7,
+      "source": "https://dualeotruyentj.com",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/dualeotruyen/icon.png",
+      "description": "Dưa Leo Truyện - truyện tranh BL/Đam mỹ",
+      "type": "comic",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "Helium Team",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/heliumtg/plugin.zip",
+      "version": 3,
+      "source": "https://heliumtg.com",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/heliumtg/icon.png",
+      "description": "Đọc truyện tranh BL từ Helium Team - Kho Truyện BL Nhà Helium",
+      "type": "comic",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "Leesin Comic",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/leesincomic/plugin.zip",
+      "version": 1,
+      "source": "https://leesincomic.com",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/leesincomic/icon.png",
+      "description": "Đọc truyện tranh từ Leesin Comic",
+      "type": "comic",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "MangaDM",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/mangadm/plugin.zip",
+      "version": 1,
+      "source": "https://mangadm.me",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/mangadm/icon.png",
+      "description": "Đọc truyện tranh BL từ MangaDM",
+      "type": "comic",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "Mèo Thâm Thuý",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/meothamthuy/plugin.zip",
+      "version": 3,
+      "source": "https://meothamthuy123.com",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/meothamthuy/icon.png",
+      "description": "Đọc truyện tranh đam mỹ từ Mèo Thâm Thuý",
+      "type": "comic",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "Navy Team",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/navyteamn/plugin.zip",
+      "version": 1,
+      "source": "https://navyteamn.com",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/navyteamn/icon.png",
+      "description": "Đọc truyện từ Navy Team - Kho Truyện Hay Mỗi Ngày",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "nHentai",
+      "author": "Pikam (dựa trên vBook)",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/nhentai/plugin.zip",
+      "version": 7,
+      "source": "https://nhentai.net",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/nhentai/icon.png",
+      "description": "nHentai - ưu tiên Yaoi/BL, đã loại nội dung trẻ vị thành niên",
+      "type": "comic",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "Roads Team Novel",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/roadsteami/plugin.zip",
+      "version": 1,
+      "source": "https://roadsteami.net",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/roadsteami/icon.png",
+      "description": "Đọc novel (truyện chữ) từ Roads Team",
+      "type": "novel",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "推书君 Tuishujun",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/tuishujun/plugin.zip",
+      "version": 1,
+      "source": "https://www.tuishujun.com",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/tuishujun/icon.png",
+      "description": "推书君 - ưu tiên 纯爱/耽美 (đam mỹ), đọc chương miễn phí",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "推书君 (thường)",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/tuishujun-thuong/plugin.zip",
+      "version": 1,
+      "source": "https://www.tuishujun.com",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/tuishujun-thuong/icon.png",
+      "description": "推书君 bản thường - đã lọc bỏ đam mỹ, bách hợp, hậu cung, đồng nhân",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "WebtoonLib",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/webtoonlib/plugin.zip",
+      "version": 1,
+      "source": "https://webtoonlib.to",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/webtoonlib/icon.png",
+      "description": "WebtoonLib - manhwa tiếng Anh, ưu tiên BL (Yaoi / Shounen Ai / Omegaverse)",
+      "type": "comic",
+      "locale": "en_US"
+    },
+    {
+      "name": "WordPress AIO",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/wordpress-aio/plugin.zip",
+      "version": 2,
+      "source": "https://wordpress.com",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/wordpress-aio/icon.png",
+      "description": "Đọc truyện trên mọi blog WordPress (bài mục lục, trang mục lục, chuyên mục, chuỗi bài)",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "YaoiFresh",
+      "author": "Pikam",
+      "path": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/yaoifresh/plugin.zip",
+      "version": 1,
+      "source": "https://yaoifresh.com",
+      "icon": "https://raw.githubusercontent.com/vexchzi/vbook-extensions/main/yaoifresh/icon.png",
+      "description": "YaoiFresh - manhwa BL/Yaoi tiếng Anh",
+      "type": "comic",
+      "locale": "en_US",
+      "tag": "nsfw"
+    }
+  ]
+}

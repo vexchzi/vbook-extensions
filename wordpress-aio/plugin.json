@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "WordPress AIO",
+    "author": "Pikam",
+    "version": 2,
+    "source": "https://wordpress.com",
+    "regexp": "https?:\\/\\/([a-z0-9-]+\\.wordpress\\.com\\/[^?#]+|[a-z0-9.-]+\\.[a-z]{2,}\\/(\\d{4}\\/\\d{2}\\/\\d{2}\\/[^?#]+|category\\/[^?#]+))(\\?.*)?(#.*)?",
+    "description": "Đọc truyện trên mọi blog WordPress (bài mục lục, trang mục lục, chuyên mục, chuỗi bài)",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "novel"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

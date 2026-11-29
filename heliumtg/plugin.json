@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Helium Team",
+    "author": "Pikam",
+    "version": 3,
+    "source": "https://heliumtg.com",
+    "regexp": "https?:\\/\\/(www\\.)?heliumtg\\.com\\/manga\\/[^\\/?#]+\\/?(\\?.*)?",
+    "description": "Đọc truyện tranh BL từ Helium Team - Kho Truyện BL Nhà Helium",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

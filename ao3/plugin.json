@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "AO3 - Archive of Our Own",
+    "author": "Pikam",
+    "version": 1,
+    "source": "https://archiveofourown.org",
+    "regexp": "https?:\\/\\/(www\\.)?archiveofourown\\.org\\/works\\/\\d+(\\/chapters\\/\\d+)?\\/?(\\?.*)?(#.*)?",
+    "description": "Đọc fanfic trên Archive of Our Own (AO3)",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "novel",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

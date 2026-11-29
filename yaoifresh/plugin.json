@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "YaoiFresh",
+    "author": "Pikam",
+    "version": 1,
+    "source": "https://yaoifresh.com",
+    "regexp": "https?:\\/\\/(www\\.)?yaoifresh\\.com\\/manga\\/[a-z0-9-]+\\/?(\\?.*)?",
+    "description": "YaoiFresh - manhwa BL/Yaoi tiếng Anh",
+    "locale": "en_US",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

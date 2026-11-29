@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "nHentai",
+    "author": "Pikam (dựa trên vBook)",
+    "version": 7,
+    "source": "https://nhentai.net",
+    "regexp": "https?:\\/\\/(www\\.)?nhentai\\.net\\/g\\/\\d+\\/?(\\?.*)?",
+    "description": "nHentai - ưu tiên Yaoi/BL, đã loại nội dung trẻ vị thành niên",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

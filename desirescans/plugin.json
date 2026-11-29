@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "DesireScans",
+    "author": "Pikam",
+    "version": 4,
+    "source": "https://desirescans.com",
+    "regexp": "https?:\\/\\/(www\\.)?desirescans\\.com\\/series\\/comic\\/[^\\/?#]+\\/?(\\?.*)?",
+    "description": "Read BL / Yaoi comics from DesireScans (free chapters only)",
+    "locale": "en_US",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

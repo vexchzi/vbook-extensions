@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "name": "Navy Team",
+    "author": "Pikam",
+    "version": 1,
+    "source": "https://navyteamn.com",
+    "regexp": "navyteamn\\.com",
+    "description": "Đọc truyện từ Navy Team - Kho Truyện Hay Mỗi Ngày",
+    "locale": "vi_VN",
+    "tag": "",
+    "type": "novel"
+  },
+  "script": {
+    "home": "home.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

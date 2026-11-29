@@ -1,0 +1,10 @@
+# file zip tạm, chỉ giữ plugin.zip
+*.zip
+!*/plugin.zip
+*.vsix
+NClientV3/
+test.json
+__pycache__/
+_tmpb/
+_repo-bundle.tgz
+.agent/

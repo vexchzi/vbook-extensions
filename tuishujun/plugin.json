@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "推书君 Tuishujun",
+    "author": "Pikam",
+    "version": 1,
+    "source": "https://www.tuishujun.com",
+    "regexp": "https?:\\/\\/(www\\.|m\\.)?tuishujun\\.com\\/books\\/(read\\/)?\\d+\\/?(\\?.*)?",
+    "description": "推书君 - ưu tiên 纯爱/耽美 (đam mỹ), đọc chương miễn phí",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "chinese_novel",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

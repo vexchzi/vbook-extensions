@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Comix",
+    "author": "Pikam",
+    "version": 2,
+    "source": "https://comix.to",
+    "regexp": "https?:\\/\\/(www\\.)?comix\\.(to|ws)\\/title\\/[^\\/?#]+\\/?(\\?.*)?",
+    "description": "Comix.to - lọc Boys Love theo tag chi tiết (chạy bằng trình duyệt trong app)",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

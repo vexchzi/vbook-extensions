@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Leesin Comic",
+    "author": "Pikam",
+    "version": 1,
+    "source": "https://leesincomic.com",
+    "regexp": "https?:\\/\\/(www\\.)?leesincomic\\.com\\/truyen\\/[^\\/?#]+\\/?(\\?.*)?",
+    "description": "Đọc truyện tranh từ Leesin Comic",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

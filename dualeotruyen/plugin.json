@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Dưa Leo Truyện",
+    "author": "Pikam",
+    "version": 7,
+    "source": "https://dualeotruyentj.com",
+    "regexp": "https?:\\/\\/(www\\.)?dualeotruyen[a-z0-9]*\\.[a-z]+\\/truyen-tranh\\/[^\\/?#]+\\/?(\\?.*)?",
+    "description": "Dưa Leo Truyện - truyện tranh BL/Đam mỹ",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
