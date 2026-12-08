@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "name": "Roads Team",
+    "author": "Pikam",
+    "version": 1,
+    "source": "https://roadsteami.com",
+    "regexp": "https?:\\/\\/(www\\.)?roadsteami\\.com\\/(?!novel-)(?!tag\\/|loc-truyen|tai-khoan|dang-tien-hanh|da-hoan-thanh|tieu-thuyet)[a-z0-9-]+\\/?(\\?.*)?",
+    "description": "Truyện tranh BL / manhwa đam mỹ từ Roads Team",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": { "home": "home.js", "genre": "genre.js", "detail": "detail.js", "search": "search.js", "toc": "toc.js", "chap": "chap.js" }
+}

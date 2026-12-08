@@ -1,13 +1,11 @@
-// home.js - Tab Khám Phá (chỉ novel)
-load("config.js");
-
 function execute() {
   return Response.success([
-    { title: "Mới cập nhật", input: novelSearchUrl("", "&m_orderby=latest"), script: "gen.js" },
-    { title: "Novel mới", input: novelSearchUrl("", "&m_orderby=new-manga"), script: "gen.js" },
-    { title: "Xem nhiều", input: novelSearchUrl("", "&m_orderby=views"), script: "gen.js" },
-    { title: "Đánh giá cao", input: novelSearchUrl("", "&m_orderby=rating"), script: "gen.js" },
-    { title: "Đã hoàn", input: novelSearchUrl("", "&genre%5B%5D=da-hoan&op=1"), script: "gen.js" },
-    { title: "A-Z", input: novelSearchUrl("", "&m_orderby=alphabet"), script: "gen.js" }
+    { title: "Mới cập nhật", input: "novel", script: "gen.js" },
+    { title: "Lọc · mới cập nhật", input: "loc:rstf_sort=updated", script: "gen.js" },
+    { title: "Lọc · mới đăng", input: "loc:rstf_sort=newest", script: "gen.js" },
+    { title: "Đang ra", input: "loc:rstf_status=ongoing", script: "gen.js" },
+    { title: "Hoàn thành", input: "loc:rstf_status=completed", script: "gen.js" },
+    { title: "ABO", input: "loc:rstf_tags[]=256", script: "gen.js" },
+    { title: "18+", input: "loc:rstf_tags[]=36", script: "gen.js" }
   ]);
 }
